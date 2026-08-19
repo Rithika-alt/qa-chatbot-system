@@ -1,0 +1,32 @@
+{
+    "python": {
+        "category": "programming language",
+        "creator": "Guido van Rossum",
+        "year": "1991",
+        "type": "high-level programming language"
+    },
+    "nltk": {
+        "category": "NLP library",
+        "creator": "Steven Bird, Ewan Klein, and Edward Loper",
+        "year": "2001",
+        "type": "natural language processing toolkit"
+    },
+    "spacy": {
+        "category": "NLP library",
+        "creator": "Explosion",
+        "year": "2015",
+        "type": "industrial-strength NLP library"
+    },
+    "streamlit": {
+        "category": "web framework",
+        "creator": "Adrien Treuille, Amanda Kelly, and Thiago Teixeira",
+        "year": "2019",
+        "type": "Python application framework"
+    },
+    "rasa": {
+        "category": "conversational AI framework",
+        "creator": "Rasa",
+        "year": "2016",
+        "type": "open-source conversational AI framework"
+    }
+}
